@@ -1,0 +1,97 @@
+
+.home-container {
+  overflow-y: auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.home-content {
+  padding-top: 96px;
+  text-align: center;
+  padding: 32px;
+}
+.home-content{
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+.input {
+  width: 300px;
+  max-width: 80%;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #090909;
+  border-radius: 4px;
+}
+.home-heading{
+  font-size: 22px;
+  color:white
+ 
+}
+
+.home-light-heading{
+  font-size: 22px;
+  color:black;
+}
+  
+
+.books-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+
+.book-card {
+  background-color: #7f7c7c;
+  width: 264px;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.book-title {
+  font-size: 18px;
+  margin: 8px;
+  text-align: center;
+}
+.book-author {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+.book-description {
+  font-size: 14px;
+  text-align: center;
+  flex-grow: 1;
+}
+
+
+.borrow-button {
+  background-color: #5782fa;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+.dark-theme{
+  background-color: #090909;
+}
+.light-theme{
+  background-color:#ffffff;
+}
+                
+.no-books-light-message{
+  color:black;
+  font-family:roboto;
+}
+.no-books-message{
+  color:white;
+  font-family:roboto;
+}

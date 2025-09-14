@@ -1,0 +1,74 @@
+.header{
+    height:12vh;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px;
+    background-color: rgb(87, 130, 250);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+} 
+.home-card-button-container{
+    display:flex;
+    gap: 30px;
+}
+.log-out-button{
+    background-color:red;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    color:white;
+    cursor:pointer;
+    font-family:Roboto;
+}
+.home-button{
+    background-color:transparent;
+    border:none;
+    font-family:Roboto;
+    cursor:pointer;
+    font-size:20px;
+    color:white;
+    font-weight: 500;
+
+
+}
+.cart-button
+{
+    background-color:transparent;
+    border:none;
+    font-family:Roboto;
+    cursor:pointer;
+    font-size:20px;
+    color:white;
+    font-weight: 500;
+}
+.icon{
+    font-size: 30px;
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.light-icon{
+    background-color:transparent;
+    border:none;
+    font-family:Roboto;
+    padding:6px;
+   
+    
+}
+.dark-icon{
+    background-color:transparent;
+    border:none;
+    font-family:Roboto;
+    padding:6px;
+    
+}
+.icon{
+    height:140px;
+}
+.theme-logout-container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap: 10px;
+}

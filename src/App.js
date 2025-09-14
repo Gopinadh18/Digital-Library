@@ -1,25 +1,45 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from 'react';
+import { CartContext } from './context/CartContext';
+import Home from './Home/Home';
+import Cart from './Cart/Cart';
+import LoginPage from './LoginPage/LoginPage';
+import Header from './Header/Header';
+import NotFound from './NotFound/NotFound';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+
+function AppWrapper({ isDarkMode, setIsDarkMode }) {
+  const location = useLocation();
+
+  const showHeaderPaths = ['/home', '/cart'];
+  const shouldShowHeader = showHeaderPaths.includes(location.pathname);
+
+  return (
+    <>
+      {shouldShowHeader && (
+        <Header isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+      )}
+      <Routes>
+        <Route path="/" element={<LoginPage />} />
+        <Route path="/home" element={<Home isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />} />
+        <Route path="/cart" element={<Cart isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </>
+  );
+}
 
 function App() {
+  const [cartBooks, setCartBooks] = useState([]);
+  const [isDarkMode, setIsDarkMode] = useState(false);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <CartContext.Provider value={{ cartBooks, setCartBooks }}>
+      <BrowserRouter>
+        <AppWrapper isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+      </BrowserRouter>
+    </CartContext.Provider>
   );
 }
 
 export default App;
+
